@@ -1,4 +1,7 @@
 chromadb==1.5.9
+# chromadb 1.5.9 calls Tokenizer.enable_truncation, which tokenizers 1.0 removed.
+# Drop this pin once a chromadb release supports tokenizers 1.x.
+tokenizers<1
 anthropic==2.8.0
 pymupdf==1.28.0
 python-docx==1.2.0
