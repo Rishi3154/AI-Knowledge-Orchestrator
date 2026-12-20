@@ -200,6 +200,19 @@ label{
 
 }
 
+/*
+The selected tab (primary button) is filled with the navy primary
+colour, so its label must be light. Without this, the global
+p/span/label rule paints it navy and it disappears.
+*/
+
+.stButton>button[kind="primary"],
+.stButton>button[kind="primary"] *{
+
+    color:#FFFFFF!important;
+
+}
+
 /* ==========================================================
    METRICS
 ========================================================== */
