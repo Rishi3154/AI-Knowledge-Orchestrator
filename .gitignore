@@ -21,6 +21,7 @@ database/
 
 # Streamlit
 .streamlit/cache/
+.streamlit/secrets.toml
 
 # OS files
 .DS_Store

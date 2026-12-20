@@ -258,11 +258,20 @@ label{
    USER MESSAGE
 ========================================================== */
 
+/*
+The question text sits directly inside .user-message, so the colour
+must be set on the bubble itself, not only on its children. Without
+it the text inherits Streamlit's theme colour, which is near-white
+in dark mode and disappears against the light bubble.
+*/
+
 .user-message{
 
-    background:#EEF2FF;
+    background:#E3EAF6;
 
-    border-left:4px solid var(--primary);
+    color:var(--text)!important;
+
+    border-left:4px solid var(--text);
 
     border-radius:16px;
 
@@ -275,6 +284,14 @@ label{
 .user-message *{
 
     color:var(--text)!important;
+
+}
+
+/* Drop Streamlit's own band behind the user message (gray in dark mode). */
+
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]){
+
+    background:transparent;
 
 }
 
