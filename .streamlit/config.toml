@@ -1,0 +1,9 @@
+# The custom stylesheet (components/styles.css) is built for a light
+# palette. Pin Streamlit's light theme so a visitor whose system is in
+# dark mode doesn't get light text on the light backgrounds.
+[theme]
+base = "light"
+primaryColor = "#1E4174"
+backgroundColor = "#F9EBDE"
+secondaryBackgroundColor = "#EFE0D2"
+textColor = "#1E4174"
